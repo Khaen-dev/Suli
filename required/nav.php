@@ -19,8 +19,7 @@
                     <a href="favorites.php">Kedvenc boltok</a>
                     <a href="logout.php">Kijelentkezés</a>
                 <?php } else { ?>
-                    <a href="login.php">Bejelentkezés</a>
-                    <a href="register.php">Regisztráció</a>
+                    <a href="reglog.php">Bejelentkezés</a>
                 <?php } ?>
             </div>
         </div>

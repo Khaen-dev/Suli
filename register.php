@@ -48,6 +48,6 @@
         <label class="title">Jelszó megerősítése</label>
         <input type="password" name="pass2" placeholder="*****">
         <input type="submit" name="reg-btn" value="Regisztráció">
-        </form>
+    </form>
 </body>
 </html>

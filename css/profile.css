@@ -5,6 +5,7 @@
     --dark-gray: #4e4e4e;
     --light-gray: #dedede;
     --red: #ff4d4d;
+    --dark-red: #d80000;
     --green: #66BB6A;
     --default: #81d640;
     --dark-green: #75c23a;
@@ -26,6 +27,7 @@ body {
 
 .profile-card{
     display: block;
+    overflow: hidden;
     margin: 20px auto;
     padding: 20px;
     width: 30%;
@@ -33,6 +35,8 @@ body {
     border-top: 4px solid var(--dark-green);
     border-radius: 20px;
     box-shadow: #b3b3b3 0px 3px 15px;
+    animation-name: profileForm;
+    animation-duration: 1.5s;
 }
 .profile-card h3{
     text-align: center;
@@ -41,6 +45,12 @@ body {
 .profile-info{
     display: block;
     margin-bottom: 10px;
+    animation-name: profileInput;
+    animation-duration: 1s;
+}
+.profile-info a{
+    animation-name: profileLabel;
+    animation-duration: 1s;
 }
 .profile-info a{
     cursor: pointer;
@@ -49,7 +59,7 @@ body {
 .profile-info input[type=submit]:hover{
     background-color: var(--dark-green);
 }
-.button{
+/* .button{
     border: none;
     border-radius: 10px;
     margin-left: 20px;
@@ -57,7 +67,7 @@ body {
     padding: 5px;
     cursor: pointer;
     float: right;
-}
+} */
 .profile-info input[type=text], .profile-info input[type=password]{
     display: none;
     border-radius: 5px;
@@ -67,7 +77,8 @@ body {
     text-align: right;
 }
 .savechanges-btn{
-    width: 100%;
+    width: 30%;
+    float: right;
     display: block;
     padding: 10px;
     border-radius: 10px;
@@ -75,10 +86,30 @@ body {
     background-color: var(--default);
     margin-top: 30px;
     cursor: pointer;
+    transition-duration: 0.5s;
 }
 .savechanges-btn:hover{
-    background-color: var(--dark-green);
+    box-shadow: 0 0 5px 2px var(--default);
+    transition-duration: 0.5s;
 }
 .profile-info span{
     float: right;
 }
+.deleteacc-btn{
+    background-color: var(--red);
+    width: 30%;
+    float: left;
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 30px;
+    cursor: pointer;
+    transition-duration: 0.5s;
+}
+.deleteacc-btn:hover{
+    box-shadow: 0 0 5px 2px var(--red);
+    transition-duration: 0.5s;
+}
+
+
