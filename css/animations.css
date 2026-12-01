@@ -24,18 +24,18 @@
     }
 }
 @keyframes profileInput{
-    0%{
-        margin-left: 15px;
+    from{
+        margin-left: 20px;
         opacity: 0;
     }
-    100%{
+    to{
         margin-left: 0;
         opacity: 1;
     }
 }
 @keyframes profileLabel{
     0%{
-        margin-right: 15px;
+        margin-right: 20px;
         opacity: 0;
     }
     100%{
