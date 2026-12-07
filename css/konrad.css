@@ -26,11 +26,81 @@ body {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     outline: none;
     transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    animation-name: megjelenes;
+    animation-duration: 1.5s;
+}
+
+@keyframes megjelenes {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
 }
 
 .search input[type="text"]:focus {
     border-color: #81d640;
     box-shadow: 0 4px 14px rgba(129, 214, 64, 0.35);
+}
+
+.darab {
+    max-width: 1000px;
+    margin: 0 auto 8px;
+    color: #4e4e4e;
+}
+
+.kedvencek {
+    background-color: var(--white);
+    min-height: 100vh;
+}
+
+.kedvencek main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 110px 16px 40px;
+}
+
+.kedvencek main h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.store {
+    background: white;
+    border-left: 5px solid var(--default);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.store strong {
+    font-size: 18px;
+}
+
+.store p {
+    color: var(--dark-gray);
+    margin-top: 4px;
+}
+
+.store a {
+    display: block;
+    text-decoration: none;
+}
+
+.store input[type="submit"] {
+    margin-top: 10px;
+    padding: 7px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffebee;
+    color: #c62828;
+    cursor: pointer;
+}
+
+.store input[type="submit"]:hover {
+    background-color: #ffcdd2;
 }
 
 .talalatok {
@@ -61,4 +131,83 @@ body {
 .talalat:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+@keyframes beuszasbal {
+    from {
+        opacity: 0;
+        margin-left: -200px;
+    }
+    to {
+        opacity: 1;
+        margin-left: 0;
+    }
+}
+
+@keyframes beuszasjobb {
+    from {
+        opacity: 0;
+        margin-left: 200px;
+    }
+    to {
+        opacity: 1;
+        margin-left: 0;
+    }
+}
+
+.store-card {
+    animation-name: beuszasjobb;
+    animation-duration: 1s;
+}
+
+.store {
+    animation-name: beuszasbal;
+    animation-duration: 1s;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.store:nth-of-type(even) {
+    animation-name: beuszasjobb;
+}
+
+.store:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+@keyframes beuszastalalat {
+    from {
+        opacity: 0;
+        transform: translateX(-200px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.elso .talalat {
+    animation-name: beuszastalalat;
+    animation-duration: 0.5s;
+    animation-fill-mode: backwards;
+}
+
+.elso .talalat:nth-of-type(2) {
+    animation-delay: 0.15s;
+}
+
+.elso .talalat:nth-of-type(3) {
+    animation-delay: 0.3s;
+}
+
+.elso .talalat:nth-of-type(4) {
+    animation-delay: 0.45s;
+}
+
+.elso .talalat:nth-of-type(5) {
+    animation-delay: 0.6s;
+}
+
+.elso .talalat:nth-of-type(n+6) {
+    animation-delay: 0.75s;
 }
