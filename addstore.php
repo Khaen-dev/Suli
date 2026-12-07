@@ -41,6 +41,7 @@ $storeTypes = ['Kávézó', 'Pékség', 'Cukrászda', 'Fodrászat', 'Szépségsz
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bolt hozzáadása</title>
     <link rel="stylesheet" href="css/boti.css">
+    <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/nav.css">
 </head>
 <body>

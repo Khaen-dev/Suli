@@ -29,6 +29,7 @@ if ($subscription['is_active']) {
     <title>Saját boltok</title>
     <script src="https://kit.fontawesome.com/086e7cefb3.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="css/boti.css">
+    <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/nav.css">
 </head>
 <body>

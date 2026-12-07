@@ -29,6 +29,7 @@ $plans = queryAll($conn, "SELECT * FROM pricing ORDER BY tier");
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Árazás</title>
     <link rel="stylesheet" href="css/boti.css">
+    <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/nav.css">
 </head>
 <body>

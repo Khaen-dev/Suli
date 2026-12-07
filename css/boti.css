@@ -29,6 +29,8 @@ body {
     border-radius: 20px;
     border-top: 4px solid var(--dark-green);
     box-shadow: #b3b3b3 0px 3px 15px;
+    animation-name: addstoreForm;
+    animation-duration: 0.6s;
 }
 
 .form-container h2 {
@@ -105,6 +107,10 @@ body {
     box-shadow: #b3b3b3 0px 3px 15px;
     color: var(--black);
     text-decoration: none;
+    animation-name: mystoresCard;
+    animation-duration: 0.5s;
+    animation-fill-mode: backwards;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .store-name {
@@ -124,6 +130,17 @@ body {
     color: var(--dark-gray);
 }
 
+.store-card:hover {
+    transform: translateY(-5px);
+    box-shadow: #b3b3b3 0px 8px 20px;
+}
+
+.store-card:nth-child(2) { animation-delay: 0.1s; }
+.store-card:nth-child(3) { animation-delay: 0.2s; }
+.store-card:nth-child(4) { animation-delay: 0.3s; }
+.store-card:nth-child(5) { animation-delay: 0.4s; }
+.store-card:nth-child(n+6) { animation-delay: 0.5s; }
+
 .store-button {
     position: absolute;
     bottom: 15px;
@@ -142,6 +159,7 @@ body {
     background-color: var(--default);
     border-top: none;
     text-align: center;
+    animation-name: mystoresAddButton;
 }
 
 .add i {
@@ -191,7 +209,13 @@ body {
     border-radius: 20px;
     border-top: 4px solid var(--gray);
     box-shadow: #b3b3b3 0px 3px 15px;
+    animation-name: pricingCard;
+    animation-duration: 0.6s;
+    animation-fill-mode: backwards;
 }
+
+.pricing-card:nth-child(2) { animation-delay: 0.15s; }
+.pricing-card:nth-child(3) { animation-delay: 0.3s; }
 
 .pricing-card.featured {
     border-top-color: var(--dark-green);
@@ -295,6 +319,7 @@ body {
     font-weight: bold;
     color: var(--dark-gray);
     text-decoration: none;
+    transition: background-color 0.2s;
 }
 
 .sidebar-nav a:hover {
@@ -327,6 +352,8 @@ body {
     border-radius: 20px;
     border-top: 4px solid var(--dark-green);
     box-shadow: #b3b3b3 0px 3px 15px;
+    animation-name: dashboardContent;
+    animation-duration: 0.5s;
 }
 
 .content-section h2 {
@@ -375,6 +402,8 @@ body {
     border-radius: 10px;
     font-size: 14px;
     font-weight: bold;
+    animation-name: dashboardMessage;
+    animation-duration: 0.4s;
 }
 
 /* Gombok */
@@ -387,10 +416,15 @@ body {
     font-size: 14px;
     font-weight: bold;
     cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
 }
 
 .btn:hover {
     background-color: var(--dark-green);
+}
+
+.btn:active {
+    transform: scale(0.95);
 }
 
 .btn-red {
@@ -416,7 +450,13 @@ body {
     background-color: #fff;
     border-left: 4px solid var(--default);
     border-radius: 15px;
+    animation-name: dashboardStat;
+    animation-duration: 0.5s;
+    animation-fill-mode: backwards;
 }
+
+.stat:nth-child(2) { animation-delay: 0.1s; }
+.stat:nth-child(3) { animation-delay: 0.2s; }
 
 .stat-value {
     font-size: 28px;
@@ -474,6 +514,8 @@ body {
 .dash-table td {
     padding: 10px 8px;
     border-bottom: 1px solid #eee;
+    animation-name: dashboardTableRow;
+    animation-duration: 0.6s;
 }
 
 .badge {
