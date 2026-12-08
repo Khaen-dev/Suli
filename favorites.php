@@ -3,7 +3,7 @@
 require "required/config.php";
 require "required/functions.php";
 if(!isset($_COOKIE['id'])) {
-    header("Location: login.php");
+    header("Location: reglog.php");
     
 }
 

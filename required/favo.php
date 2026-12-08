@@ -34,7 +34,7 @@ function runQuery($conn, $sql, $params = [])
 function getLoggedInUserId()
 {
     if (!isset($_COOKIE['id'])) {
-        header("Location: login.php");
+        header("Location: reglog.php");
         exit();
     }
     return (int)$_COOKIE['id'];

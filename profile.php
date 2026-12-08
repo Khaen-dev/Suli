@@ -50,7 +50,7 @@
         $fejlec .= "Content-type: text/html; charset=UTF-8\r\n";
 
         if(mail($kinek, $targy, $uzenet, $fejlec)){
-            header("Location: delprofile.php?userid=$user[id]");
+            alert('A fióktörlés véglegesítéssel kapcsolatban az emailt elküldtük!');
         }
         else{
             echo "basszameg";

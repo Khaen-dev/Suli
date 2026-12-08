@@ -14,18 +14,19 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body{
     font-family: Arial;
 }
 /* NAV */
-nav.nav{
+/* nav.nav{
     text-decoration: none;
     color: #333;
     padding: 15px 20px;
-    display: inline-block;
     position: fixed;
+    overflow: hidden;
 }
 .nav ul{
     background-color:var(--default);
@@ -45,6 +46,33 @@ nav.nav{
 }
 .nav ul li:hover{
     background-color: var(--dark-green);
+} */
+.nav{
+	background: var(--default);
+	overflow: hidden;
+}
+
+.nav ul{
+	list-style-type: none;
+}
+
+.nav ul li a.menu-left{
+	float: left;
+}
+
+.nav ul li a.menu-right{
+	float: right;
+}
+
+.nav ul li a{
+	padding: 20px;
+	font-size: 20px;
+	text-decoration: none;
+	color: var(--black);
+}
+
+.nav ul li a:hover{
+	background-color: var(--dark-green);
 }
 
 /* DROPDOWN */

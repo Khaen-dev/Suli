@@ -74,8 +74,13 @@
         <input type="text" name="last_name" placeholder="Fazekas">
         <label class="title">Keresztnév</label>
         <input type="text" name="first_name" placeholder="Jenő">
+
         <label class="title">Jelszó</label>
         <input type="password" name="pass1" placeholder="*****">
+        <label for="length"></label>
+        <label for="upper"></label>
+        <label for="number"></label>
+
         <label class="title">Jelszó megerősítése</label>
         <input type="password" name="pass2" placeholder="*****">
         <input type="submit" name="reg-btn" value="Regisztráció">
