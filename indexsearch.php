@@ -18,11 +18,10 @@ require "required/config.php";
     
     $stmt = "SELECT  name, address FROM stores WHERE name LIKE '%$_GET[keresett]%' OR address LIKE '%$_GET[keresett]%'";
     $found = $conn->query($stmt);
-    echo "<p class='darab'>Találatok száma: " . mysqli_num_rows($found) . "</p>";
     while($f = $found->fetch_assoc()){
         echo "<a class='talalat' href='storepage.php?name=$f[name]'>".$f['name'] . " - " . $f['address'] . "</a>";
-
     }
+    echo "<p class='darab'>Találatok száma: " . mysqli_num_rows($found) . "</p>";
     ?>
     </form>
 
