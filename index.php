@@ -18,7 +18,7 @@ require "required/config.php";
     </header>
     <form class = 'search'>
     <input type="text" name = "search-bar" id="search-bar" placeholder = 'Keress egy boltot!'>
-    <div id = "search-box"></div>
+    <div id = "search-box" class = "elso"></div>
 
     </form>
 
@@ -28,6 +28,7 @@ require "required/config.php";
     $("#search-box").load("indexsearch.php?keresett=");
 
 document.getElementById("search-bar").addEventListener('keyup', (e)=>{
+    document.getElementById("search-box").classList.remove("elso");
     var ertek = e.target.value;
     $("#search-box").load("indexsearch.php?keresett="+ertek);
 });
