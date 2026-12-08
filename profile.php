@@ -22,7 +22,7 @@
 
             if(password_verify($_POST['old_pw'], $user['password'])){
                 $hash = password_hash($_POST['new_pw'], PASSWORD_DEFAULT);
-                $conn->query("UPDATE users SET first_name = '$hash' WHERE id=$_COOKIE[id]");
+                $conn->query("UPDATE users SET password = '$hash' WHERE id=$_COOKIE[id]");
             }
         }
         if(isset($_POST['new_email'])){
@@ -50,7 +50,7 @@
         $fejlec .= "Content-type: text/html; charset=UTF-8\r\n";
 
         if(mail($kinek, $targy, $uzenet, $fejlec)){
-            echo "<script>alert('A fiók törléssel kapcsolatos megerősítő email-t elküldtük')</script>";
+            header("Location: delprofile.php?userid=$user[id]");
         }
         else{
             echo "basszameg";

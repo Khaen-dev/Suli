@@ -21,23 +21,24 @@
     }
 
     if(isset($_POST['reg-btn'])){
+        if($_POST['email'] != 0){
+            $user = findUser($_POST['email']);
+            if($user == 0){
 
-        $user = findUser($_POST['email']);
-        if($user == 0){
+                if($_POST['pass1'] == $_POST['pass2']){
 
-            if($_POST['pass1'] == $_POST['pass2']){
-
-                $hash = password_hash($_POST['pass1'], PASSWORD_DEFAULT);
-                $conn->query("INSERT INTO users (email, last_name, first_name, password) VALUES ('$_POST[email]', '$_POST[last_name]', '$_POST[first_name]', '$hash')");
-                
-                header("Location: reglog.php");
+                    $hash = password_hash($_POST['pass1'], PASSWORD_DEFAULT);
+                    $conn->query("INSERT INTO users (email, last_name, first_name, password) VALUES ('$_POST[email]', '$_POST[last_name]', '$_POST[first_name]', '$hash', 0)");
+                    
+                    header("Location: reglog.php");
+                }
+                else{
+                    alert("Nem egyeznek a jelszavak!");
+                }
             }
             else{
-                alert("Nem egyeznek a jelszavak!");
+                alert("Van már ilyen felhasználó!");
             }
-        }
-        else{
-            alert("Van már ilyen felhasználó!");
         }
     }
 ?>

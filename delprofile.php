@@ -4,12 +4,11 @@
     
     if(isset($_GET['userid'])){
         $userid = $_GET['userid'];
-        // $conn->query("DELETE * FROM users WHERE id=$userid");
-        echo $userid;
-        // header("login.php");
+        $conn->query("UPDATE users SET deleted = 1 WHERE id=$userid");
+        header("Location: logout.php");
     }
     else{
-        header("index.php");
+        header("Location: index.php");
     }
 
 ?>
