@@ -17,9 +17,8 @@ require "required/config.php";
         <?php require "required/nav.php"; ?>
     </header>
     <form class = 'search'>
-    <input type="text" name = "search-bar" id="search-bar" placeholder = 'Keress egy boltot!'>
-    <div id = "search-box" class = "elso"></div>
-
+        <input type="text" name = "search-bar" id="search-bar" placeholder = 'Keress egy boltot!'>
+        <div id = "search-box" class = "elso"></div>
     </form>
 
 </body>

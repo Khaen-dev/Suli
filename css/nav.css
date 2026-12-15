@@ -21,7 +21,7 @@ body{
     font-family: Arial;
 }
 /* NAV */
-/* nav.nav{
+nav.nav{
     text-decoration: none;
     color: #333;
     padding: 15px 20px;
@@ -46,10 +46,11 @@ body{
 }
 .nav ul li:hover{
     background-color: var(--dark-green);
-} */
-.nav{
+}
+/* .nav{
 	background: var(--default);
 	overflow: hidden;
+    position: fixed;
 }
 
 .nav ul{
@@ -73,7 +74,7 @@ body{
 
 .nav ul li a:hover{
 	background-color: var(--dark-green);
-}
+} */
 
 /* DROPDOWN */
 .dropbtn {
